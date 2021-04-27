@@ -1,0 +1,1 @@
+Proper routing tutorial coming soon. For now, see how [routes are defined in the test-suite](https://github.com/peacefulcraft-network/api-router/blob/main/test/src/public/routes.php) for example usage. The application entrypoint that requires in the routes file is [here](https://github.com/peacefulcraft-network/api-router/blob/main/test/src/public/test-server.php).
