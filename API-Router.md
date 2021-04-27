@@ -1,8 +1,0 @@
-API Router is a simple PHP framework designed primarily for the creation of RESTful APIs. Later tooling may be added to support a wider array of use cases, but right now the framework works best for APIs that support JSON output. Incoming [PUT/POST] requests can be of any Content-Type which PHP natively supports, as well as 'application/json'.
-
-### Key concepts
-- **Routing** is handled by a custom routing tree implementation. The router supports all HTTP request types, as well as 'generic routes' that are protocol agnostic for cases like work queues and application messaging. The routing system takes a request uri, resolves it to a list of middleware classes and a controller class that are responsible for handling the request.
-
-- **Field Validation** utilities are included for basic existence checking. These utilities are indented to handle tedious checks that need to happen before more business-logic oriented checks - things like checking for non-null values and non-empty strings. For more comprehensive checking and value *sanitization* you will need your own code or preferred library.
-
-- **Enumerated Types** less of a catch now given the recent approval of native `enum`s in PHP 8.1, this framework includes an abstract [`Enum` type](https://github.com/peacefulcraft-network/api-router/blob/main/src/enum/Enum.php). If you're just in the market for an `Enum` and don't want any of the routing tools, feel free to snag our implementation at the link for your application.
