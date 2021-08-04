@@ -1,4 +1,4 @@
-`api-router` has a rudimentary plugin system that supports plugin route additions and custom commands that can be registered to the application console. The related classes are defined [here](https://github.com/peacefulcraft-network/api-router/tree/main/src/api). Our test suite contains a [very rudimentary plugin]() that provides a route and a console command.
+`api-router` has a rudimentary plugin system that supports plugin route additions and custom commands that can be registered to the application console. The related classes are defined [here](https://github.com/peacefulcraft-network/api-router/tree/main/src/api). Our test suite contains a [very rudimentary plugin](https://github.com/peacefulcraft-network/api-router/blob/main/test/src/api/DummyPlugin.php) that provides a route and a console command.
 
 **Name Collisions**\
 Note that routes and commands are prefixed to avoid collisions between first-party resources and other plugin resources. The prefix is set via the `getPrefix(): string {}` method  in your main plugin class. If an empty string is provided, the default is `strtolower((new ReflectionClass(YourPlugin::class))->getShortName());`
